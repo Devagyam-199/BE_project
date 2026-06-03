@@ -1,0 +1,29 @@
+# Environments
+.env
+venv/
+ENV/
+.venv/
+
+# Database
+*.db
+
+# OS files
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node
+node_modules/
+dist/
+
+# Uploads/Temporary
+uploads/
+*.jpeg
+*.png
+
+# IDEs
+.vscode/
+.idea/
